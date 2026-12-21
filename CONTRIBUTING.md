@@ -43,3 +43,7 @@ Welcome to **refugiOS**! We are glad you're here. This project is dedicated to d
 4. **Ejecuta los tests:** `bash tests/run_all.sh` antes de abrir el PR (ver [doc/Suite-de-Tests-ES.md](doc/Suite-de-Tests-ES.md)). Si corriges un fallo, añade un test y comprueba que falla sin tu corrección.
 5. **Pull Request:** Vincula tu PR al Issue correspondiente.
 6. **Idioma del código:** Por favor, mantén los comentarios del código, nombres de variables y lógica en **inglés** para mantener la consistencia internacional.
+
+## Pruebas de imágenes
+
+El generador tests/populate_complete_system.py localiza scripts e i18n.py respecto al repositorio. Usa un entorno desechable y mantén los secretos de publicación fuera de los flujos versionados.

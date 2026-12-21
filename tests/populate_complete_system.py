@@ -34,7 +34,9 @@ os.makedirs(VAULTS_DIR, exist_ok=True)
 os.makedirs(MAPS_DIR, exist_ok=True)
 
 # Copy all repository scripts
-REPO_SCRIPTS = "/home/ganso/codigo/refugiOS/scripts"
+from pathlib import Path
+REPO_ROOT = Path(__file__).resolve().parents[1]
+REPO_SCRIPTS = str(REPO_ROOT / "scripts")
 for s in os.listdir(REPO_SCRIPTS):
     src = os.path.join(REPO_SCRIPTS, s)
     if os.path.isfile(src):
@@ -43,7 +45,7 @@ for s in os.listdir(REPO_SCRIPTS):
         os.chmod(dst, 0o755)
 
 # Copy i18n.py
-shutil.copy("/home/ganso/codigo/refugiOS/i18n.py", os.path.join(SCRIPTS_DIR, "i18n.py"))
+shutil.copy(REPO_ROOT / "i18n.py", os.path.join(SCRIPTS_DIR, "i18n.py"))
 
 # Create mock ZIM files and symlinks
 def create_mock_file(path, size_mb=10):
