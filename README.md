@@ -3,7 +3,8 @@
 </h1>
 
 <p align="center">
-  <a href="README.en.md"><strong>🇬🇧🇺🇸 Read this in English</strong></a>
+  <a href="README.en.md"><strong>🇬🇧🇺🇸 Read this in English</strong></a> ·
+  <a href="README.zh.md"><strong>🇨🇳 阅读中文版</strong></a>
 </p>
 
 <p align="center">
